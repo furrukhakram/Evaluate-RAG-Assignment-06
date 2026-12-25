@@ -1,0 +1,123 @@
+
+[
+  {
+    "question": "What is the refund request window?",
+    "answer": "Customers can request a refund within 30 calendar days of receiving their order.",
+    "chunk_ids": ["refund_policy_a1"],
+    "type": "direct"
+  },
+  {
+    "question": "How long does standard shipping usually take?",
+    "answer": "Standard shipping usually takes 3 to 5 business days after an order has been processed.",
+    "chunk_ids": ["shipping_policy_a1"],
+    "type": "direct"
+  },
+  {
+    "question": "What must an employee submit to request annual leave?",
+    "answer": "The employee must complete the Annual Leave Request Form and submit it to their department manager.",
+    "chunk_ids": ["hr_forms_a1"],
+    "type": "direct"
+  },
+  {
+    "question": "How long does HR take to review submitted forms?",
+    "answer": "The HR department reviews submitted forms within 3 working days.",
+    "chunk_ids": ["hr_forms_a5"],
+    "type": "direct"
+  },
+  {
+    "question": "What conditions must a product meet to qualify for a refund?",
+    "answer": "The product must be unused, undamaged, and returned in its original packaging.",
+    "chunk_ids": ["refund_policy_a2"],
+    "type": "paraphrase"
+  },
+  {
+    "question": "What should a customer do if shipment tracking has not changed for more than 3 business days?",
+    "answer": "The customer should contact the support team.",
+    "chunk_ids": ["shipping_policy_a4"],
+    "type": "paraphrase"
+  },
+  {
+    "question": "How quickly can customers receive an express delivery?",
+    "answer": "Express shipping usually takes 1 to 2 business days after processing and is available only for eligible delivery locations.",
+    "chunk_ids": ["shipping_policy_a2"],
+    "type": "paraphrase"
+  },
+  {
+    "question": "How soon must an employee report a change in personal information?",
+    "answer": "The change should be reported within 10 working days.",
+    "chunk_ids": ["hr_forms_a4"],
+    "type": "paraphrase"
+  },
+  {
+    "question": "Which form is required for annual leave requests?",
+    "answer": "Annual Leave Request Form.",
+    "chunk_ids": ["hr_forms_a1"],
+    "type": "exact_term"
+  },
+  {
+    "question": "What is the name of the form used to request sick leave?",
+    "answer": "Sick Leave Form.",
+    "chunk_ids": ["hr_forms_a2"],
+    "type": "exact_term"
+  },
+  {
+    "question": "Which form must new employees complete during onboarding?",
+    "answer": "Employee Information Form.",
+    "chunk_ids": ["hr_forms_a3"],
+    "type": "exact_term"
+  },
+  {
+    "question": "What is the name of the form used to update employee personal information?",
+    "answer": "Employee Information Update Form.",
+    "chunk_ids": ["hr_forms_a4"],
+    "type": "exact_term"
+  },
+  {
+    "question": "Within what period can customers request a refund, and when are shipping charges refundable?",
+    "answer": "Customers can request a refund within 30 calendar days of receiving their order. Shipping charges are refundable if the product arrived damaged or the company sent the wrong item.",
+    "chunk_ids": ["refund_policy_a1", "refund_policy_a5"],
+    "type": "multi_part"
+  },
+  {
+    "question": "How long does standard shipping take, and what should customers do if tracking does not update for more than 3 business days?",
+    "answer": "Standard shipping usually takes 3 to 5 business days after processing. Customers should contact the support team if tracking does not update for more than 3 business days.",
+    "chunk_ids": ["shipping_policy_a1", "shipping_policy_a4"],
+    "type": "multi_part"
+  },
+  {
+  "question": "What is the refund request window, and how long are approved refunds processed after the returned item is received and inspected?",
+  "answer": "Customers can request a refund within 30 calendar days of receiving their order. Approved refunds are processed within 7 business days after the returned item is received and inspected.",
+  "chunk_ids": ["refund_policy_a1", "refund_policy_a4"],
+  "type": "multi_part"
+  },
+  {
+    "question": "Which form should an employee submit for annual leave, and how long does HR take to review submitted forms?",
+    "answer": "The employee must submit the Annual Leave Request Form to their department manager at least 5 working days before the planned leave. HR reviews submitted forms within 3 working days.",
+    "chunk_ids": ["hr_forms_a1", "hr_forms_a5"],
+    "type": "multi_part"
+  },
+  {
+    "question": "What is the CEO's annual salary?",
+    "answer": "I don't know",
+    "chunk_ids": [],
+    "type": "must_refuse"
+  },
+  {
+    "question": "What is the company's registered office address?",
+    "answer": "I don't know",
+    "chunk_ids": [],
+    "type": "must_refuse"
+  },
+  {
+    "question": "Which courier company delivers the orders?",
+    "answer": "I don't know",
+    "chunk_ids": [],
+    "type": "must_refuse"
+  },
+  {
+    "question": "What annual bonus amount does the company pay its employees?",
+    "answer": "I don't know",
+    "chunk_ids": [],
+    "type": "must_refuse"
+  }
+]
